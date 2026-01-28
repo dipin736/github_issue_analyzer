@@ -94,7 +94,7 @@ Fetch and cache GitHub issues.
   "cached_successfully": true
 }
 ```
-
+![alt text](<Screenshot 2026-01-27 221434.png>)
 ---
 
 ### 2. **POST /analyze**
@@ -109,7 +109,7 @@ Analyze cached issues with an LLM.
   "prompt": "Summarize key issues and suggest fixes"
 }
 ```
-
+![alt text](<Screenshot 2026-01-27 221344.png>)
 **Response:**
 
 ```json
